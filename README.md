@@ -4,3 +4,5 @@
 복잡한 과정을 누구나 알아볼 수 있는 화면으로 만드는 일을 좋아합니다.
 
 **주로 쓰는 기술** Next.js, TypeScript, React
+
+**이메일** dong53358@gmail.com
